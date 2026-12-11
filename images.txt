@@ -27,4 +27,5 @@
 #homeassistant/home-assistant:dev
 #kilianhett/chp_seg:1.0.1
 #mrtrix3/mrtrix3
-bids/validator:latest
+#bids/validator:latest
+kilianhett/chp_seg:1.0.2
